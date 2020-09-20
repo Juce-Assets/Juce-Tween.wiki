@@ -7,5 +7,5 @@ Welcome to **Juce-Tween**, the open-source tweening library that's part of the J
 ## Quick navigation:
 | About Juce | Setup guide | Documentation |
 | --- | --- | --- |
-| [asdasd](https://twitter.com/home) | [asdasd](https://twitter.com/home) | [asdasd](https://twitter.com/home) |
+| [asdasd](https://twitter.com/home) | [asdasd](https://twitter.com/home) | [asdasd](https://github.com/Guillemsc/Juce-Tween/wiki/Documentation) |
 | Introducing Snowplow - why we built it and what it does | Show file differences that haven't been staged | Introducing Snowplow - why we built it and what it does |
