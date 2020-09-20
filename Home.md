@@ -1,3 +1,1 @@
-Welcome to the Juce-Tween wiki!
-
-![GitHub Logo](Misc/LogoNoBack.png)
+![](https://github.com/Guillemsc/Juce-Tween/blob/master/Misc/LogoRed.png)
