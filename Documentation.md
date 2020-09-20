@@ -1,4 +1,4 @@
-[Home](https://github.com/Guillemsc/Juce-Tween/wiki) => [Documentation](https://github.com/Guillemsc/Juce-Tween/wiki/Documentation)
+[Home](https://github.com/Guillemsc/Juce-Tween/wiki) -> [Documentation](https://github.com/Guillemsc/Juce-Tween/wiki/Documentation)
 
 asdasdasdasdad
 - 1 Overview
